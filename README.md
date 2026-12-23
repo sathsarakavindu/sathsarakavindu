@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/kavindu-sathsara"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:sathsarakavindu70@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://play.google.com/store/apps/dev?id=6496127033087579206&hl=en"><img src="https://img.shields.io/badge/Google_Play-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play" /></a>
+ 
 </p>
 
 ---
